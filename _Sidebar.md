@@ -7,6 +7,6 @@ _Concepts_<br>
 
 [Stream Page](https://github.com/OmegaX1000/StreamUI/wiki/Stream-Page)<br>
 
-[Stream Elements](https://github.com/OmegaX1000/StreamUI/wiki/Stream-Element)<br>
+[Stream Element](https://github.com/OmegaX1000/StreamUI/wiki/Stream-Element)<br>
 
 ***
