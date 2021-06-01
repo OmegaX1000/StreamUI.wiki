@@ -1,1 +1,1 @@
-Stream Container (WIP)
+StreamUI uses a Container System to Hold all of the pages which in turn holds the UI Elements.
